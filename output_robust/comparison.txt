@@ -1,0 +1,5 @@
+IMPROVEMENT 3 - ROBUST MAIN DISPARITY, AGAINST THE MAIN TASK
+points that vote, on average  : 27%
+distance jitter, robust       : 1.7 mm mean, 97 mm max
+distance jitter, main task    : 7.9 mm mean, 186 mm max
+largest change of distance    : 230 mm

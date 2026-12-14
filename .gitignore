@@ -1,0 +1,8 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+
+# input videos (course material, 36 MB) and the submission archive stay out of the repository
+robot-navigation-video/
+*.zip

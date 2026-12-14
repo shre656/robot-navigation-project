@@ -1,0 +1,8 @@
+IMPROVEMENT 1 - MOVING DISPARITY RANGE
+frame pairs                         : 389
+frames searched over [0, 128]       : 1
+highest range reached               : [81, 145] at frame 309
+main disparity vs fixed range       : max difference 3.38 px, mean 0.054 px
+frames differing by more than 0.5 px: 7
+alarm frames, moving / fixed range  : 60 / 60 (0 frames disagree)
+matching time per frame             : 3.6 ms moving, 8.4 ms fixed

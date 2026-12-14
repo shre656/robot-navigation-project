@@ -1,0 +1,33 @@
+PARAMETER STUDY
+===============
+frame pairs: 389; reference: window 11, area 100, sub-pixel mode
+agreement : share of the disparity map within 1 px of the main disparity
+jitter    : deviation of the distance from its 7-frame running median, mean (max)
+approaches: frames 1-139, frames 232-306
+
+Window size (area 100, sub-pixel mode)
+  window  agreement  jitter [mm]   mean |d_main - reference| [px]  alarm frames
+       5      29.9%    9.7 ( 179)                            0.24            60
+       7      36.0%    9.4 ( 181)                            0.16            60
+       9      40.2%    8.8 ( 183)                            0.08            60
+      11      43.3%    7.9 ( 186)                            0.00            60
+      15      47.7%    8.7 ( 175)                            0.20            60
+      21      52.5%    7.6 ( 163)                            0.51            60
+
+Central area (window 11, sub-pixel mode)
+  area  agreement  jitter [mm]   chessboard mean error per approach  alarm frames
+    60      49.4%    7.6 ( 488)     7.6%    4.2%                                60
+    80      45.9%   10.1 ( 175)     8.8%    7.1%                                60
+   100      43.3%    7.9 ( 186)    10.0%   10.7%                                60
+
+Main disparity estimator (window 11, area 100)
+  estimator      jitter [mm]   mean d_main - reference [px]  alarm frames
+  mode             7.9 ( 186)                          +0.00            60
+  integer mode    15.0 ( 224)                          +0.44            60
+  median           4.6 ( 102)                          +0.13            60
+  mean            14.6 ( 123)                          +1.51            71
+
+Share of the 100 x 100 central area covered by the chessboard
+(internal corners plus one square per side), reference distance
+  approach 1: 16% at 2.71 m (frame 1), 30% at 1.85 m (frame 71), 39% at 1.44 m (frame 91), 41% at 1.38 m (frame 95), 46% at 1.19 m (frame 106), 54% at 0.99 m (frame 118), 67% at 0.79 m (frame 131), 76% at 0.71 m (frame 139)
+  approach 2: 28% at 2.01 m (frame 232), 29% at 2.00 m (frame 233), 34% at 1.59 m (frame 248), 16% at 1.38 m (frame 269), 19% at 1.19 m (frame 277), 20% at 0.97 m (frame 278), 29% at 0.79 m (frame 286), 69% at 0.47 m (frame 306)

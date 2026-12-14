@@ -1,0 +1,33 @@
+STEREO ROBOT NAVIGATION - SUMMARY
+==================================
+frame pairs processed      : 389
+distance range             : 0.46 m .. 2.71 m
+frames in alarm (< 0.8 m)  : 60
+  alarm from frame 131 to 150 (min 0.70 m)
+  alarm from frame 286 to 325 (min 0.46 m)
+chessboard found in        : 389 frames
+
+Approach 1: frames 1-139, 2.71 m -> 0.71 m
+  distance [m]    n   W [mm]  H [mm]   err W   err H  mean|err| |  dz [%]  skew [px]  offset [px]   W* [mm]  H* [mm]
+  > 1.6         90    140.5   201.9  +12.4%  +13.4%    12.9%   |   +5.1     -0.30        -22        133.8    192.3
+  1.3 - 1.6      9    132.5   191.3   +6.0%   +7.5%     6.7%   |   -0.1     -0.41        -13        132.6    191.5
+  1.0 - 1.3     18    129.9   187.6   +3.9%   +5.4%     4.6%   |   -1.9     -0.80        -16        132.5    191.3
+  0.8 - 1.0     13    129.2   186.3   +3.4%   +4.7%     4.0%   |   -2.4     -1.45        -21        132.4    190.9
+  0.6 - 0.8      9    128.4   185.5   +2.7%   +4.2%     3.5%   |   -2.7     -1.64        -26        132.1    190.7
+
+Approach 2: frames 232-306, 2.01 m -> 0.47 m
+  distance [m]    n   W [mm]  H [mm]   err W   err H  mean|err| |  dz [%]  skew [px]  offset [px]   W* [mm]  H* [mm]
+  > 1.6         19    142.0   206.6  +13.6%  +16.1%    14.8%   |   +7.9     -0.54        -11        131.5    191.4
+  1.3 - 1.6     22    143.0   208.5  +14.4%  +17.1%    15.8%   |   +8.6     -0.71        -41        131.7    191.9
+  1.0 - 1.3      5    152.7   222.0  +22.2%  +24.7%    23.5%   |  +15.9     -1.02        -70        131.8    191.6
+  0.8 - 1.0      8    126.9   185.2   +1.5%   +4.0%     2.8%   |   -3.4     -1.33        -74        131.3    191.7
+  0.6 - 0.8     10    125.1   183.1   +0.1%   +2.8%     1.7%   |   -4.3     -2.31        -78        130.8    191.3
+  0.0 - 0.6     11    123.0   180.1   -1.6%   +1.2%     1.4%   |   -5.3     -3.99        -83        129.9    190.3
+
+  W, H    : chessboard size from the distance z of the central area (project formulas)
+  dz      : z of the central area minus the distance of the board itself, measured from
+            the disparity of its corners in the two views (diagnostic)
+  skew    : corner disparity of the left column minus the right column of the board;
+            0 when the board is parallel to the image plane
+  offset  : horizontal position of the board centre with respect to the image centre
+  W*, H*  : size obtained with the board's own corner disparity instead of z (diagnostic)
